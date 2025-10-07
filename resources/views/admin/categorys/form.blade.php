@@ -1,0 +1,28 @@
+<input type="number" name="added_by" value="{{ id('admin') }}" class="form-control" hidden>
+<div class="row g-3"> 
+    <div class="col-md-6">                      
+        <div class="form-group">
+            <label class="float-start">@lang('main.categorys.title') (@lang('main.ar')) <span class="text-danger">*</span></label>
+            <input type="text" name="title_ar" value="{{ old('title_ar', $item->title_ar) }}" class="form-control @error('title_ar') is-invalid @enderror" id="title_ar" placeholder="" required>
+            <div class="help-block with-errors"></div>
+        </div>
+    </div>
+    <div class="col-md-6">                      
+        <div class="form-group">
+            <label class="float-start">@lang('main.categorys.title') (@lang('main.en')) <span class="text-danger">*</span></label>
+            <input type="text" name="title_en" value="{{ old('title_en', $item->title_en) }}" class="form-control @error('title_en') is-invalid @enderror" id="title_en" placeholder="" required>
+            <div class="help-block with-errors"></div>
+        </div>
+    </div>
+    <div class="col-md-6">                      
+        <div class="form-group">
+            <label class="float-start">@lang('main.categorys.price') (@lang('main.riyal')) <span class="text-danger">*</span></label>
+            <input type="text" name="price" value="{{ old('price', $item->price) }}" class="form-control @error('price') is-invalid @enderror" id="price" placeholder="" required>
+            <div class="help-block with-errors"></div>
+        </div>
+    </div>
+</div>                            
+<div class="order-action mt-4 d-flex gap-3">                
+    <button type="submit" class="btn btn-primary px-5 rounded-pill shadow-sm"><i class="fa-regular fa-floppy-disk"></i> @lang('main.save')</button>
+    <button type="reset" class="btn btn-danger px-5 rounded-pill shadow-sm"><i class="fa-solid fa-rotate-left"></i> @lang('main.reset')</button>
+</div>
